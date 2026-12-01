@@ -1,0 +1,48 @@
+{
+  "searches": {
+    "id": "string",
+    "keywords": "string",
+    "type": "string",
+    "max_price": "number",
+    "active": "boolean"
+  },
+  "adapters": {
+    "id": "string",
+    "name": "string",
+    "workflow_id": "string",
+    "active": "boolean",
+    "last_ok": "date"
+  },
+  "channels": {
+    "id": "string",
+    "name": "string",
+    "workflow_id": "string",
+    "active": "boolean"
+  },
+  "lots": {
+    "id": "string",
+    "adapter_id": "string",
+    "search_id": "string",
+    "title": "string",
+    "url": "string",
+    "current_price": "number",
+    "ends_at": "date",
+    "fee_pct": "number",
+    "fee_fixed": "number",
+    "vat_pct": "number",
+    "ships": "boolean",
+    "shipping_cost": "number",
+    "total_cost": "number",
+    "fair_estimate": "number",
+    "followed": "boolean"
+  },
+  "price_history": {
+    "lot_id": "string",
+    "price": "number",
+    "seen_at": "date"
+  },
+  "digests": {
+    "date": "date",
+    "content": "string"
+  }
+}

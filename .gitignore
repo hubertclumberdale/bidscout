@@ -1,0 +1,5 @@
+# Personal config and secrets never go in the repo
+config.json
+.env
+*credentials*.json
+.DS_Store

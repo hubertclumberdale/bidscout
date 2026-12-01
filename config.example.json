@@ -1,0 +1,10 @@
+{
+  "country": "NL",
+  "currency": "EUR",
+  "searches": [
+    { "keywords": "HP Z4 G4 workstation", "type": "exact", "max_price": 600, "active": true },
+    { "keywords": "antique cabinet", "type": "category", "max_price": 400, "active": true }
+  ],
+  "adapters": ["catawiki"],
+  "channels": []
+}
